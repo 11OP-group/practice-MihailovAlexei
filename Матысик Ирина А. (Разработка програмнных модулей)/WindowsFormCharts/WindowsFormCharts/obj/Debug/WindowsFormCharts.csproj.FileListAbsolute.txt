@@ -1,0 +1,11 @@
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei-master\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormCharts\WindowsFormCharts\bin\Debug\WindowsFormCharts.exe.config
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei-master\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormCharts\WindowsFormCharts\bin\Debug\WindowsFormCharts.exe
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei-master\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormCharts\WindowsFormCharts\bin\Debug\WindowsFormCharts.pdb
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei-master\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormCharts\WindowsFormCharts\obj\Debug\WindowsFormCharts.csproj.AssemblyReference.cache
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei-master\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormCharts\WindowsFormCharts\obj\Debug\WindowsFormCharts.csproj.SuggestedBindingRedirects.cache
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei-master\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormCharts\WindowsFormCharts\obj\Debug\WindowsFormCharts.Form1.resources
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei-master\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormCharts\WindowsFormCharts\obj\Debug\WindowsFormCharts.Properties.Resources.resources
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei-master\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormCharts\WindowsFormCharts\obj\Debug\WindowsFormCharts.csproj.GenerateResource.cache
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei-master\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormCharts\WindowsFormCharts\obj\Debug\WindowsFormCharts.csproj.CoreCompileInputs.cache
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei-master\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormCharts\WindowsFormCharts\obj\Debug\WindowsFormCharts.exe
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei-master\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormCharts\WindowsFormCharts\obj\Debug\WindowsFormCharts.pdb
