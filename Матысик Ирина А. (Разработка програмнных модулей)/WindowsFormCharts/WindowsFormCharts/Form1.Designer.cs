@@ -32,24 +32,25 @@
             System.Windows.Forms.DataVisualization.Charting.Series series2 = new System.Windows.Forms.DataVisualization.Charting.Series();
             this.chartGraf = new System.Windows.Forms.DataVisualization.Charting.Chart();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.label1 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.textBoxA = new System.Windows.Forms.TextBox();
-            this.textBoxB = new System.Windows.Forms.TextBox();
             this.textBoxH = new System.Windows.Forms.TextBox();
+            this.textBoxB = new System.Windows.Forms.TextBox();
+            this.textBoxA = new System.Windows.Forms.TextBox();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
             this.ButtonGraf = new System.Windows.Forms.Button();
             this.textBoxCoordinates = new System.Windows.Forms.TextBox();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
-            this.label6 = new System.Windows.Forms.Label();
-            this.textBoxK1 = new System.Windows.Forms.TextBox();
-            this.label5 = new System.Windows.Forms.Label();
-            this.textBoxK3 = new System.Windows.Forms.TextBox();
-            this.label4 = new System.Windows.Forms.Label();
-            this.textBoxK2 = new System.Windows.Forms.TextBox();
+            this.labelGraf = new System.Windows.Forms.Label();
             this.textBoxK4 = new System.Windows.Forms.TextBox();
             this.label7 = new System.Windows.Forms.Label();
-            this.labelGraf = new System.Windows.Forms.Label();
+            this.textBoxK2 = new System.Windows.Forms.TextBox();
+            this.textBoxK3 = new System.Windows.Forms.TextBox();
+            this.textBoxK1 = new System.Windows.Forms.TextBox();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.buttonSave = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.chartGraf)).BeginInit();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
@@ -94,27 +95,32 @@
             this.groupBox1.Text = "Входные данные";
             this.groupBox1.Enter += new System.EventHandler(this.groupBox1_Enter);
             // 
-            // label1
+            // textBoxH
             // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(24, 21);
-            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(14, 14);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "a";
-            this.label1.Click += new System.EventHandler(this.label1_Click);
+            this.textBoxH.Location = new System.Drawing.Point(408, 16);
+            this.textBoxH.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.textBoxH.Name = "textBoxH";
+            this.textBoxH.Size = new System.Drawing.Size(152, 22);
+            this.textBoxH.TabIndex = 5;
+            this.textBoxH.Text = "0,1";
             // 
-            // label2
+            // textBoxB
             // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(208, 21);
-            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(14, 14);
-            this.label2.TabIndex = 1;
-            this.label2.Text = "b";
-            this.label2.Click += new System.EventHandler(this.label2_Click);
+            this.textBoxB.Location = new System.Drawing.Point(224, 16);
+            this.textBoxB.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.textBoxB.Name = "textBoxB";
+            this.textBoxB.Size = new System.Drawing.Size(152, 22);
+            this.textBoxB.TabIndex = 4;
+            this.textBoxB.Text = "10";
+            // 
+            // textBoxA
+            // 
+            this.textBoxA.Location = new System.Drawing.Point(40, 16);
+            this.textBoxA.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.textBoxA.Name = "textBoxA";
+            this.textBoxA.Size = new System.Drawing.Size(152, 22);
+            this.textBoxA.TabIndex = 3;
+            this.textBoxA.Text = "0";
             // 
             // label3
             // 
@@ -127,38 +133,33 @@
             this.label3.Text = "h";
             this.label3.Click += new System.EventHandler(this.label3_Click);
             // 
-            // textBoxA
+            // label2
             // 
-            this.textBoxA.Location = new System.Drawing.Point(40, 16);
-            this.textBoxA.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
-            this.textBoxA.Name = "textBoxA";
-            this.textBoxA.Size = new System.Drawing.Size(152, 22);
-            this.textBoxA.TabIndex = 3;
-            this.textBoxA.Text = "0";
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(208, 21);
+            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(14, 14);
+            this.label2.TabIndex = 1;
+            this.label2.Text = "b";
+            this.label2.Click += new System.EventHandler(this.label2_Click);
             // 
-            // textBoxB
+            // label1
             // 
-            this.textBoxB.Location = new System.Drawing.Point(224, 16);
-            this.textBoxB.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
-            this.textBoxB.Name = "textBoxB";
-            this.textBoxB.Size = new System.Drawing.Size(152, 22);
-            this.textBoxB.TabIndex = 4;
-            this.textBoxB.Text = "10";
-            // 
-            // textBoxH
-            // 
-            this.textBoxH.Location = new System.Drawing.Point(408, 16);
-            this.textBoxH.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
-            this.textBoxH.Name = "textBoxH";
-            this.textBoxH.Size = new System.Drawing.Size(152, 22);
-            this.textBoxH.TabIndex = 5;
-            this.textBoxH.Text = "0,1";
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(24, 21);
+            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(14, 14);
+            this.label1.TabIndex = 0;
+            this.label1.Text = "a";
+            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // ButtonGraf
             // 
             this.ButtonGraf.BackColor = System.Drawing.Color.Moccasin;
             this.ButtonGraf.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.ButtonGraf.Location = new System.Drawing.Point(592, 240);
+            this.ButtonGraf.Location = new System.Drawing.Point(592, 194);
             this.ButtonGraf.Name = "ButtonGraf";
             this.ButtonGraf.Size = new System.Drawing.Size(200, 40);
             this.ButtonGraf.TabIndex = 2;
@@ -190,88 +191,10 @@
             this.groupBox2.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
             this.groupBox2.Name = "groupBox2";
             this.groupBox2.Padding = new System.Windows.Forms.Padding(2, 3, 2, 3);
-            this.groupBox2.Size = new System.Drawing.Size(200, 224);
+            this.groupBox2.Size = new System.Drawing.Size(200, 180);
             this.groupBox2.TabIndex = 6;
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "Настройка функции";
-            // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(13, 117);
-            this.label6.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(19, 14);
-            this.label6.TabIndex = 0;
-            this.label6.Text = "k1";
-            // 
-            // textBoxK1
-            // 
-            this.textBoxK1.Location = new System.Drawing.Point(32, 112);
-            this.textBoxK1.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
-            this.textBoxK1.Name = "textBoxK1";
-            this.textBoxK1.Size = new System.Drawing.Size(152, 22);
-            this.textBoxK1.TabIndex = 3;
-            this.textBoxK1.Text = "0";
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(13, 165);
-            this.label5.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(19, 14);
-            this.label5.TabIndex = 1;
-            this.label5.Text = "k3";
-            this.label5.Click += new System.EventHandler(this.label5_Click);
-            // 
-            // textBoxK3
-            // 
-            this.textBoxK3.Location = new System.Drawing.Point(32, 160);
-            this.textBoxK3.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
-            this.textBoxK3.Name = "textBoxK3";
-            this.textBoxK3.Size = new System.Drawing.Size(152, 22);
-            this.textBoxK3.TabIndex = 4;
-            this.textBoxK3.Text = "0";
-            this.textBoxK3.TextChanged += new System.EventHandler(this.textBox2_TextChanged);
-            // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(13, 141);
-            this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(19, 14);
-            this.label4.TabIndex = 2;
-            this.label4.Text = "k2";
-            // 
-            // textBoxK2
-            // 
-            this.textBoxK2.Location = new System.Drawing.Point(32, 136);
-            this.textBoxK2.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
-            this.textBoxK2.Name = "textBoxK2";
-            this.textBoxK2.Size = new System.Drawing.Size(152, 22);
-            this.textBoxK2.TabIndex = 5;
-            this.textBoxK2.Text = "0";
-            // 
-            // textBoxK4
-            // 
-            this.textBoxK4.Location = new System.Drawing.Point(32, 184);
-            this.textBoxK4.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
-            this.textBoxK4.Name = "textBoxK4";
-            this.textBoxK4.Size = new System.Drawing.Size(152, 22);
-            this.textBoxK4.TabIndex = 7;
-            this.textBoxK4.Text = "0";
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Location = new System.Drawing.Point(13, 189);
-            this.label7.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(19, 14);
-            this.label7.TabIndex = 6;
-            this.label7.Text = "k4";
             // 
             // labelGraf
             // 
@@ -283,12 +206,103 @@
             this.labelGraf.TabIndex = 8;
             this.labelGraf.Text = "F(x) = ";
             // 
+            // textBoxK4
+            // 
+            this.textBoxK4.Location = new System.Drawing.Point(32, 143);
+            this.textBoxK4.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.textBoxK4.Name = "textBoxK4";
+            this.textBoxK4.Size = new System.Drawing.Size(152, 22);
+            this.textBoxK4.TabIndex = 7;
+            this.textBoxK4.Text = "1";
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Location = new System.Drawing.Point(13, 148);
+            this.label7.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(19, 14);
+            this.label7.TabIndex = 6;
+            this.label7.Text = "k4";
+            // 
+            // textBoxK2
+            // 
+            this.textBoxK2.Location = new System.Drawing.Point(32, 95);
+            this.textBoxK2.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.textBoxK2.Name = "textBoxK2";
+            this.textBoxK2.Size = new System.Drawing.Size(152, 22);
+            this.textBoxK2.TabIndex = 5;
+            this.textBoxK2.Text = "1";
+            // 
+            // textBoxK3
+            // 
+            this.textBoxK3.Location = new System.Drawing.Point(32, 119);
+            this.textBoxK3.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.textBoxK3.Name = "textBoxK3";
+            this.textBoxK3.Size = new System.Drawing.Size(152, 22);
+            this.textBoxK3.TabIndex = 4;
+            this.textBoxK3.Text = "1";
+            this.textBoxK3.TextChanged += new System.EventHandler(this.textBox2_TextChanged);
+            // 
+            // textBoxK1
+            // 
+            this.textBoxK1.Location = new System.Drawing.Point(32, 71);
+            this.textBoxK1.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.textBoxK1.Name = "textBoxK1";
+            this.textBoxK1.Size = new System.Drawing.Size(152, 22);
+            this.textBoxK1.TabIndex = 3;
+            this.textBoxK1.Text = "1";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Location = new System.Drawing.Point(13, 100);
+            this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(19, 14);
+            this.label4.TabIndex = 2;
+            this.label4.Text = "k2";
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Location = new System.Drawing.Point(13, 124);
+            this.label5.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(19, 14);
+            this.label5.TabIndex = 1;
+            this.label5.Text = "k3";
+            this.label5.Click += new System.EventHandler(this.label5_Click);
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Location = new System.Drawing.Point(13, 76);
+            this.label6.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(19, 14);
+            this.label6.TabIndex = 0;
+            this.label6.Text = "k1";
+            // 
+            // buttonSave
+            // 
+            this.buttonSave.BackColor = System.Drawing.Color.Moccasin;
+            this.buttonSave.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.buttonSave.Location = new System.Drawing.Point(592, 240);
+            this.buttonSave.Name = "buttonSave";
+            this.buttonSave.Size = new System.Drawing.Size(200, 40);
+            this.buttonSave.TabIndex = 7;
+            this.buttonSave.Text = "Сохраниеть график";
+            this.buttonSave.UseVisualStyleBackColor = false;
+            this.buttonSave.Click += new System.EventHandler(this.buttonSave_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 14F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.Info;
             this.ClientSize = new System.Drawing.Size(800, 485);
+            this.Controls.Add(this.buttonSave);
             this.Controls.Add(this.groupBox2);
             this.Controls.Add(this.textBoxCoordinates);
             this.Controls.Add(this.ButtonGraf);
@@ -330,6 +344,7 @@
         private System.Windows.Forms.Label labelGraf;
         private System.Windows.Forms.TextBox textBoxK4;
         private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.Button buttonSave;
     }
 }
 

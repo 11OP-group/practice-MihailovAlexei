@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Text;
 using System.Windows.Forms;
+using System.Windows.Forms.DataVisualization.Charting;
 
 namespace WindowsFormCharts
 {
@@ -116,6 +117,24 @@ namespace WindowsFormCharts
         private void textBox2_TextChanged(object sender, EventArgs e)
         {
 
+        }
+
+        private void buttonSave_Click(object sender, EventArgs e)
+        {
+            using (var sfd = new SaveFileDialog())
+            {
+                sfd.Filter = "PNG (*.png)|*.png|JPEG (*.jpg)|*.jpg";
+                sfd.FileName = "graphics.png";
+
+                if (sfd.ShowDialog() == DialogResult.OK)
+                {
+                    var format = sfd.FilterIndex == 1
+                        ? ChartImageFormat.Png
+                        : ChartImageFormat.Jpeg;
+
+                    chartGraf.SaveImage(sfd.FileName, format);
+                }
+            }
         }
     }
 }
