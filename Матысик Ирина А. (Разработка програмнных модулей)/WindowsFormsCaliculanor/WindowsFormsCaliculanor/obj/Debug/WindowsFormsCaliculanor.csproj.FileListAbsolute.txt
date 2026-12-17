@@ -1,0 +1,11 @@
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormsCaliculanor\WindowsFormsCaliculanor\bin\Debug\WindowsFormsCaliculanor.exe.config
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormsCaliculanor\WindowsFormsCaliculanor\bin\Debug\WindowsFormsCaliculanor.exe
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormsCaliculanor\WindowsFormsCaliculanor\bin\Debug\WindowsFormsCaliculanor.pdb
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormsCaliculanor\WindowsFormsCaliculanor\obj\Debug\WindowsFormsCaliculanor.csproj.AssemblyReference.cache
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormsCaliculanor\WindowsFormsCaliculanor\obj\Debug\WindowsFormsCaliculanor.csproj.SuggestedBindingRedirects.cache
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormsCaliculanor\WindowsFormsCaliculanor\obj\Debug\WindowsFormsCaliculanor.Form1.resources
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormsCaliculanor\WindowsFormsCaliculanor\obj\Debug\WindowsFormsCaliculanor.Properties.Resources.resources
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormsCaliculanor\WindowsFormsCaliculanor\obj\Debug\WindowsFormsCaliculanor.csproj.GenerateResource.cache
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormsCaliculanor\WindowsFormsCaliculanor\obj\Debug\WindowsFormsCaliculanor.csproj.CoreCompileInputs.cache
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormsCaliculanor\WindowsFormsCaliculanor\obj\Debug\WindowsFormsCaliculanor.exe
+C:\Users\stud\Documents\11ОП\practice-MihailovAlexei\Матысик Ирина А. (Разработка програмнных модулей)\WindowsFormsCaliculanor\WindowsFormsCaliculanor\obj\Debug\WindowsFormsCaliculanor.pdb
