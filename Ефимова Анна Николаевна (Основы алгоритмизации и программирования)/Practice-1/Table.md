@@ -7,9 +7,3 @@
 | Типы лицензий | Freemium | Community, Professional и Enterprise | Бесплатная |
 | Поддерживаемые ЯП | Python, SQL, HTML/CSS, JavaScript/TypeScript, YAML, JSON, Markdown | C#, C++, Visual Basic, F# | Python, JS/TS, C/C++, C#, Java, Go, Rust, PHP, HTML/CSS, SQL и др. |
 | Ключевые расширения/плагины | JetBrains AI Assistant, Database Tools and SQL, IdeaVim | ReSharper, Visual Assist, NuGet | ESLint, GitLens |
-
-
-
-## Создание проекта:
-
-![](Image/image-1.png)
